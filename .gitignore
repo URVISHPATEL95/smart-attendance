@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+# private data: student records, face data, photos, reports
+*.db
+*.npy
+backend/face_engine/temp/
+backend/face_engine/embeddings/
+backend/reports/
